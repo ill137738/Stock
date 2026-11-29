@@ -171,3 +171,16 @@ ETN은 LS ELECTRIC 부분 중복으로 이번 비대체 우선순위 밖(기존 
 - [JBTM Q3 10-Q](https://ir.jbtmarel.com/sec-filings/all-sec-filings/content/0001628280-26-069624/jbt-20260930.htm): 관세 비용 존재, 보호무역 순증 이익 미입증.
 
 후속: JBTM/ROK/CGNX의 고객 자동화 ROI, PWR/EME 비교, KLAC/AMAT/TER의 국내 장비 대체 범위, LEU/CCJ/MP의 정책 의존·CAPEX/희석 검증. 현 주가·정상화 FCF·세후 비교 미완료. NO_BUY_APPROVAL.
+
+## 9. 25% 최종가격 스트레스 및 Cameco(CCJ) 캐나다 관세 재검증 (2026-11-29)
+
+**Owner 기준:** 관세·재고·운전자본 위험을 감안해 최종 제품/서비스 가격을 25% 올려도 구매할 만한 차별적 효용을 공급하는 기업 선호. 기존 §8의 17개 미국 상장 비대체 후보 전부 유지(구조적 수혜형 후보; MP/LEU 조건부), 기존 한국 후보 및 ETN 비교군 유지. 순위/핵심 편입/매수 변경 없음. 아래는 기존 리스트의 교차 확인이며 중복 원장은 만들지 않는다.
+
+- 전체 17개: JBTM, ROK, PWR, GEV, CGNX, KLAC, CCJ, CEG, AMAT, FCX, EME, TER, LNG, MP, LEU, BWXT, GWW. 비교 ETN, NUE, STLD. 한국 APR(278470), 파마리서치(214450)는 관세 방어 후보.
+- +25% **최종 판매가**는 Owner의 보수적 스트레스 가정이지 25% 관세의 자동 전가율이 아님. [뉴욕 연은 Staff Report 1201, 2026-09 개정](https://www.newyorkfed.org/research/staff_reports/sr1201)은 2025 관세 증가의 약 26% 소비자가격 전가 추정(연구 집계, 개별 상품 예측 아님). [Fed 2026-03-05](https://www.federalreserve.gov/econres/notes/feds-notes/the-slow-climb-how-tariffs-gradually-raised-retail-prices-in-2025-20260305.html) 소매 가격의 점진적 조정. 수입 과세가격, 재고 보유비/교체원가, 환율, 유통 가격정책 분리.
+- 가상 가격 100→125: 매출 유지 수량은 80%(판매량 감소 20%). 이익 유지 수량은 (기존 단가-기존 변동원가)/(신규 단가-신규 변동원가); 고정비 동일 가정. 실제 판정은 수량 변화·반복 구매/수주·경쟁사 대비 TCO 및 할인·재고평가/현금회전, 비용 차감 후 주당 FCF로 한다. APR/파마리서치의 실제 탄력성 UNKNOWN, 높은 OPM만으로 통과 판정 금지.
+- 캐나다 관세: [캐나다 무역위원회 안내](https://www.tradecommissioner.gc.ca/en/market-industry-info/search-country-region/country/canada-united-states-export/us-tariffs/answers-common-questions-tariffs.html), [캐나다 중앙은행 2026-10-28](https://www.bankofcanada.ca/publications/mpr/mpr-2026-10-28/tariff-assumptions/), [CRS 2026-11-02](https://www.everycrsreport.com/files/2026-11-02_R49349_4db5e1d70852be11364dad0e808409ed2862cfe0.html): 8/22 일부 품목 Section338 50%, USMCA 충족만으로 예외 불가; 에너지/칼륨비료/핵심광물 신규 조치 예외. 품목별 관세 분리. [CCJ Q3 SEC MD&A](https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex992.htm): 2026 직접 관세 영향 중대하지 않을 것으로 회사 예상, 천연 우라늄·UF6·농축우라늄의 캐나다 에너지 관세 예외 유지 가정 및 향후 불확실성 명시. 영구 무관세/전체 제품 면제 단정 금지.
+- [EIA 2025 Uranium Marketing Annual Report](https://www.eia.gov/uranium/marketing/): 미국 민간 발전소 우라늄 인도량 46.9M lb U3O8e; 원산지 캐나다 32%, 카자흐스탄 28%, 호주 15%, 미국 7%, 기타 18%. 캐나다 원산지 전체 ≠ Cameco 점유율. 장기계약 구매 87%, 현물 13%; 연료 공급의 계약 관성. 미국 자체 채굴로 단기 대체하기 어려움. [WNA 세계 생산](https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production): 2024 캐나다 세계 광산 생산 24%, 카자흐 39%; McArthur River/Key Lake 고품위 광산. [Cameco Q3](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3): 2026 생산 지분 기준 19.5–20.5M lb 가이던스, 향후 5년 연평균 계약 인도 28M lb 초과, Fuel Services 13–14M kgU 가이던스(변환/연료), Westinghouse 지분 49%(전체 이익 귀속 아님), GLE 농축은 개발 옵션(상업 대규모 가동 아님). [회사 전략](https://www.cameco.com/invest/strategy). Kazakhstan Inkai JV 노출, 구매물량과 생산량 차이, 원가·장기계약 가격 상한/시차 및 Westinghouse 프로젝트 위험.
+- CCJ는 캐나다 국적/미국 상장으로 한국 세후 우위가 사라지는 것이 아님. 국내에 동일한 우라늄 광산/변환/글로벌 연료 서비스 노출이 없음. 한국 원전 EPC/기자재(두산 등)는 보완 관계. 미국 광산 UEC/UUUU 신규 비교(실제 생산·자산 및 희석 검증 전 후보만), LEU는 농축, CEG 발전. CCJ 구조적 수혜형 후보 유지; 공급망 해자 높음이라는 정성평가이며 주가 적정성·관세 순수혜/정확한 25% 전가 능력 미입증. 절대적 가격 결정권 없음.
+
+**후속:** §8의 전 후보를 0/10/25% 최종가격 상승 시 고객 총비용, 판매량, 수익·현금회전, 대체 가능성으로 감사. 원자재는 계약가격/시장가격/관세의 효과 분리. 기업별 현 시점 밸류·실제 계약 관세 분담 미완료. NO_BUY_APPROVAL.
