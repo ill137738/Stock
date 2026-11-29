@@ -120,3 +120,28 @@ Owner: 신규 기업 계속 발굴. 비교 후보만 추가, 기존 우선순위
 - [PNR Q3](https://investors.pentair.com/news-releases/news-release-details/pentair-reports-third-quarter-2026-results): FY26 매출 약 -3% 예상. [AOS Q3](https://investor.aosmith.com/news-releases/news-release-details/o-smith-reports-third-quarter-2026-results): 북미 부문 매출 $761.6M(+3%), 부문 이익률23.6%, 주거 온수기 수량 감소. [OC Q3](https://investor.owenscorning.com/investors/stock-performance-and-earnings/press-releases/press-release-details/2026/Owens-Corning-Announces-Third-Quarter-2026-Results/default.aspx): 단열 부문 매출 $1.001B vs $0.941B, EBITDA $215M/21%.
 - [ABT Q3](https://abbott.mediaroom.com/2026-10-21-Abbott-Reports-Third-Quarter-2026-Results-and-Reaffirms-Full-Year-EPS-Guidance): 혈액 기반 대장암 선별검사 출시(재택 자가검사와 다름). [QDEL Q3](https://ir.quidelortho.com/news/news-release-details/2026/QuidelOrtho-Reports-Third-Quarter-2026-Financial-Results/default.aspx): Point of Care $119.6M(-27.3%), 호흡기 시즌 약세. [SSYS Q3](https://investors.stratasys.com/news-events/press-releases/detail/998/stratasys-releases-third-quarter-2026-financial-results): 산업용 적층제조, 현지화 수혜는 회사 견해.
 - PM 우선 심화: SNA, ALC/COO(인터로조 HOLD 비교), ENPH/REZI(개인 에너지·주거 위험관리), AOS vs 경동나비엔, SSYS vs PRLB. 현재 가격·ROIC/FCF·관세 전가·25% 가격탄력성 미완료. NO_BUY_APPROVAL.
+
+## 후속 — 저비용 주택·물류/조리 자동화·재택 치료 (2026-11-30)
+
+Owner의 계속 발굴 요청. 신규 비교 후보만, 기존 핵심/제외/보류 및 JBTM R1 우선순위 불변. HD 경제 응용 가설이며 과학적 예측 아님. 구조적 수혜형 후보, 실제 25% 최종가격 방어·세후 기대수익 미검증.
+
+| 기업 | 티커 | 구조적 수혜 가설 | 주요 반론/국내 비교 |
+|---|---|---|---|
+| Midera Food Processing | MFP | 단백질·제빵·스낵 산업용 가공 자동화, JBTM 직접 비교 | 분할 후 독립 비용/부채/고객 ROI, 가금·수산 매출 분모 및 설치 기반 비교 |
+| Symbotic | SYM | 물류창고 고밀도 저장·로봇 자동화, 인건비 및 재고비 절감 | Walmart 집중·계약/매출 인식·지배구조·주식 희석, 현대무벡스/SFA 비교 |
+| Cavco | CVCO | 공장제작 주택으로 주거비 및 현장 노동 절감 | 토지/설치/금융비, 지역 규제, 보험·대출 부문 별도, 공급과잉 |
+| Champion Homes | SKY | 공장제작/모듈 주택 | 토지·인허가·신용 비용·주택 경기, CVCO 비교 |
+| Middleby | MIDD | 상업용 조리/외식 노동 자동화 | 개인 직접군 아님, 외식경기 및 분할 후 실적 기준 변경 |
+| Zebra Technologies | ZBRA | 산업 바코드·스캐너·데이터 수집·자동화 | 하드웨어 상품화/AI 카메라 대체, 고객 CAPEX, 한국 제품군 조사 |
+| Tactile Medical | TCMD | 림프부종·기도 청소 재택 치료 | 보험/처방 의존, 환자 직접성≠지불 독립, 경쟁/급여 기준 |
+| Inogen | INGN | 휴대 산소발생기로 이동·재택 생활 | 적자·유통/보험 의존·가격 경쟁, HOLD |
+| 현대무벡스 | 319400 | 물류 및 제조공정 자동화 | 그룹·고객 편중, 수주 마진, 해외 실적/지배구조 |
+| 에스에프에이 | 056190 | 자동창고·물류·제조 공정 장비 | 디스플레이/배터리 CAPEX, 연결 자회사/소수지분, 수주 이익·현금흐름 |
+
+### 1차 자료 (2026-11-30)
+- [MFP 2026-11-17 Q3](https://investors.midera.com/news-releases/news-release-details/midera-food-processing-reports-third-quarter-2026-results): 7/6 MIDD 분리, 10/23 가금 장비 Phoenix Innovations 인수(연매출 run rate 약 $25M), Q3 순익 $20.9M vs $14.3M, 순부채 $199.8M, 독립비용 추정 포함 조정 순레버리지 1.2x. 독립 첫 분기, 과거 carve-out 수치와 직접 동일시 금지. [MIDD Q3](https://middlebycorporation.gcs-web.com/news-releases/news-release-details/middleby-corporation-reports-third-quarter-results-16): 분할 후 상업용 조리장비 집중. 기존 JBTM 분석의 신규 경쟁사로 MFP만 교차 연결, 핵심 승격 없음.
+- [SYM FY26 10-K](https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm): FY26 매출 $2.805B vs $2.247B, 미국 매출 92%, 10/29 Walmart 계약 초기 약 $6B 구매·개발 지원 약정(수년, 매출 즉시 확정 아님); [FY26 실적](https://symbotic.gcs-web.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results) 첫 연간 GAAP 흑자 회사 발표. 지배구조/주당 현금흐름 감사 필요. [ZBRA Q3](https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/zebra-technologies-announces-third-quarter-2026-results.html).
+- [현대무벡스 그룹 9/30](https://www.hyundaigroup.com/media/list.asp?idx=14335&mode=view&page=2&pageSize=9&searchStr=&serboardsort=): 금호타이어 함평 물류 자동화 720억원, 2028-10까지 공급 계획. [SFA 공식](https://www.sfa.co.kr/en/business05-02/): 물류 시스템 1,900건 이상 공급 회사 주장, 전수 독립 검증 아님.
+- [CVCO FY27 Q2](https://www.sec.gov/Archives/edgar/data/278166/000162828026068294/cvco-20260926xex991.htm): 주택 판매량·단가 증가 및 인수 영향. [SKY FY27 Q2](https://www.sec.gov/Archives/edgar/data/90896/000119312526445376/sky-ex99_1.htm). [Census MHS](https://www.census.gov/programs-surveys/mhs/data/annual-data.html) 공장제작 주택 가격/면적 비교; 토지 및 설치·주거 전체 비용을 별도 산정해야 함.
+- [TCMD Q3](https://tactilemedical.gcs-web.com/news-releases/news-release-details/tactile-systems-technology-inc-reports-third-quarter-2026): 9M 매출 $252.8M +12%, 순익 $13.2M vs $8.5M, Q3 림프부종 제품 매출 89%, Q3 순익 전년 대비 감소. [INGN Q3](https://investor.inogen.com/news-events/press-releases/detail/270/inogen-announces-third-quarter-2026-financial-results): 미국 산소 렌탈 사업 11/2 매각, 계속사업 GAAP 순손실 $14.8M. 렌탈 매각으로 보험 의존 해소 단정 금지.
+- PM 신규 우선 심화 MFP vs JBTM, SYM vs 현대무벡스/SFA, CVCO vs SKY, TCMD는 보험 및 직접 지불 분리 후 판단. 한국 경쟁력 동급이면 세후 우위 적용. 현재 주가/ROIC/FCF/오너 리스크 전수 감사 및 실제 순수혜 미완료. NO_BUY_APPROVAL.
