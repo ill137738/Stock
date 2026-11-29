@@ -124,3 +124,50 @@ Owner는 관세를 국내 산업 육성의 정책 신호로 해석하며, 미국
 - 상대가격: 한국 관세 전 가격 100, 중국 90, 가상 관세 25%/40%면 도착원가 125/126. 중국 대비 상대 경쟁력 개선이 한국 기업 절대 EBIT 증가를 보장하지 않음. 일본/EU 경쟁사 세율 차이와 수요탄력성 고려. 예시: 관세대상 수입 과세가격이 전사매출 20%, 추가 관세 10%p, 업체 경제적 부담 50%면 매출 대비 EBIT -1%p(수량/환율 일정). 가격 전가·계약·마진 및 실제 과세가격 분모 확인.
 - 한국 후보: HD현대일렉트릭/LS/효성(현지생산·납기·전력 수요), 삼성전자/SK하이닉스(메모리 대체 어려움, 미국 전공정 압박/높은 CAPEX), 삼성바이오로직스(인증/전환 비용/록빌), LGES(미국 ESS, 원재료·보조금), APR/파마리서치(브랜드/의료기기 차별성, 미국 수입가격·유통계약·수요탄력성; 관세 수혜 확정 금지), 자동차/범용 석화·철강(경쟁 대체·원가 위험). 기존 순위/제외 불변.
 - JBTM [2026 Q1 공식](https://ir.jbtmarel.com/news/press-releases/detail/536/jbt-marel-corporation-reports-first-quarter-2026-results-and-reiterates-full-year-2026-guidance) 관세 대응 후 2026 순 영향 25–50bp 추정(당시 가이던스). [2026 Q3 10-Q](https://ir.jbtmarel.com/sec-filings/all-sec-filings/content/0001628280-26-069624/jbt-20260930.htm) 9M 매출 organic +1.8%, Q3 Protein 매출 +6.3%, 조정 EBITDA margin 22.4%, 순관세 비용/환급 영향 여전히 존재. 리쇼어링의 장기 식품 자동화·수율 수혜는 가설, 현재 관세 순수혜·매출 성장분 정량 귀속 미입증. 고객 CAPEX 지연과 장비 부품 수입비용이 반증. JBTM 기존 Core2/단일 R1 유지. NO_BUY_APPROVAL.
+
+## 8. 미국 상장 비대체 핵심 후보와 K-뷰티 관세 방어 (2026-11-29)
+
+Owner 요청: 한국 기업과 유사한 투자 노출이면 세후 장점 반영, 미국 내 보호무역 수혜 중 한국 상장기업으로 대체하기 어려운 기업만 별도 리스트업. PM 순위는 가격 미반영 연구 순서이며 기존 활성/제외/보류·Core2/JBTM R1 불변.
+
+| 순위 | 티커 | 차별 노출 | 핵심 반론 |
+|---:|---|---|---|
+| 1 | JBTM | 식품 가공 자동화·설치기반 | 자체 관세비용, 고객 CAPEX |
+| 2 | ROK | 북미 공장 제어·SW 생태계 | LS 부분 중복, 경기·가격 |
+| 3 | PWR | 북미 전력망 현장 시공 | 인력비·프로젝트 지연 |
+| 4 | GEV | 대형 가스터빈·설치기반 서비스 | 두산/한국 전력기기 일부 중복 |
+| 5 | CGNX | 산업 머신비전·AI 검사 | 한국/일본 경쟁, 경기 |
+| 6 | KLAC | 반도체 검사·계측 | 수출통제·팹 CAPEX |
+| 7 | CCJ | 캐나다 우라늄 채굴·변환/핵연료 | 광산·가격·계약 |
+| 8 | CEG | 미국 발전 자산/전력계약 | 전력규제·원전 정지·가격 |
+| 9 | AMAT | 광범위한 전공정 장비 | 국내 소부장 일부 중복, 중국 규제 |
+| 10 | FCX | 미국 포함 구리 광산 | 해외 운영·원자재 사이클 |
+| 11 | EME | 미국 전기·기계 설비 시공 | 숙련 인력·프로젝트 지연 |
+| 12 | TER | 반도체 테스트·협동로봇/AMR | 로봇 매출 비중 낮음, 일부 국내 중복 |
+| 13 | LNG | 미국 LNG 액화·수출 | 국내 제조업 직접 수혜보다 우방국 에너지 안보·수출, 정책/글로벌 가스 가격 |
+| 14 | MP | 미국 광산·희토류 분리·자석 | 지원/가격하한·증설 위험 |
+| 15 | LEU | 미국 우라늄 농축 역량 | 조건부 수주·증설 자금·기존 수입 의존 |
+| 16 | BWXT | 미국 특수 핵연료·해군 원자력 공급망 | 정부 계약 의존; 방산 독립 트랙 |
+| 17 | GWW | 북미 산업용 MRO 유통 | 관세에 따른 매입비·제조 CAPEX 지연 |
+
+ETN은 LS ELECTRIC 부분 중복으로 이번 비대체 우선순위 밖(기존 연구 제외 아님). NUE/STLD의 관세 보호 초과이익은 과도기형 비교. 다른 기업은 구조적 수혜형 후보(실제 보호무역 순수혜 미입증; MP/LEU는 정책 및 증설 조건부). CCJ는 캐나다 본사 NYSE 상장. TSM/삼성, 국내 장비/AMAT·KLAC·TER는 직접 대체 여부 제품별 검증.
+
+### K-뷰티 방어 가설
+[파마리서치 3Q26 IR](https://pharmaresearch.com/file_download.php?filename=6572206757.pdf&filepath=data&origin_filename=IR+BOOK_PharmaResearch_3Q26.pdf) 매출 171,542백만원/OP62,627백만원 → 36.5%; [APR 3Q26 IR](https://apr-in.aprd.io/ir/APR_Earnings%20Release_3Q26_ENG_vFF.pdf) 매출773,115백만원/OP160,640백만원 →20.8%(IFRS18 조기 적용, 이전 기준 22.9%). 회사 발표 확인. 의료미용·브랜드의 차별화와 높은 마진이 관세 흡수/가격 전가를 가능하게 할 수 있다는 Owner 가설. 미국 평균소득이 높아도 가격탄력성·대체재 존재. 과세가격 15달러/소매50달러, 가상 25% 관세 3.75달러=소매 7.5% 인상(전액 전가 가정). 추가 10%p × 전사 매출 대비 과세가격 20% × 기업 부담 50% → OPM -1%p (판매량·환율·기존 매출 일정). 실제 각 사 수입 과세가격/품목관세·수입자 및 유통 계약 UNKNOWN. 파마리서치 미국 주입제 인허가 별도, 현지 시술 매출로 간주 금지. 두 기업은 보호무역 직접 수혜가 아니라 관세 방어 후보.
+
+### 신규 1차 자료 (확인 2026-11-29)
+- [PWR Q3](https://investors.quantaservices.com/news-events/press-releases/detail/407/quanta-services-reports-third-quarter-2026-results): 전체 backlog $63.7B, 확정 매출 아님.
+- [ROK 공식 IR](https://www.rockwellautomation.com/en-us/company/investor-relations/financial-overview.html): 북미 설치기반 우위 회사 주장.
+- [CGNX Q3 SEC](https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/a10042026-xex991xq32026ear.htm): 머신비전 및 RealSense 인수 발표(종결 별도).
+- [GEV Q3](https://www.gevernova.com/news/articles/ge-vernova-releases-third-quarter-2026-financial-results-announces-agreement-acquire): 가스발전 장비 수주잔고+슬롯 예약 122GW, 모두 확정 주문 아님.
+- [KLAC 10-Q](https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000034/klac-20260930.htm): 공정제어 매출 +29% YoY.
+- [AMAT FY26 Q4](https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026): 전공정/수출통제 리스크.
+- [EME Q3 SEC](https://www.sec.gov/Archives/edgar/data/105634/000010563426000132/eme-ex991_2026930xq3.htm): 전기/기계 설비 및 제조·산업 수요.
+- [TER Q3](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results): 로봇 $96M/전사 $1,306M(~7.4%); 반도체 테스트 $1,072M.
+- [CCJ Q3](https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results); [FCX 운영 업데이트](https://investors.fcx.com/investors/news-releases/news-release-details/2026/Freeport-Provides-Third-Quarter-2026-Operational-Update/default.aspx).
+- [MP Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm): Mountain Pass 및 2025-12 자석 제조 개시.
+- [LEU Q3](https://investors.centrusenergy.com/news-releases/news-release-details/centrus-reports-third-quarter-2026-results): 조건부 농축 backlog $5.4B, 확정 매출 아님.
+- [BWXT 10/1 계약](https://investors.bwxt.com/news-releases/news-release-details/bwxt-awarded-189-million-naval-nuclear-fuel-contract): 미국 해군 핵연료 $189M.
+- [CEG Q3](https://investors.constellationenergy.com/news-releases/news-release-details/constellation-reports-third-quarter-2026-results); [LNG Q3](https://lngir.cheniere.com/news-events/press-releases/detail/349/cheniere-reports-third-quarter-2026-results-raises-full); [GWW Q3](https://invest.grainger.com/investor-news/news-details/2026/GRAINGER-REPORTS-RESULTS-FOR-THE-THIRD-QUARTER-2026/default.aspx).
+- [JBTM Q3 10-Q](https://ir.jbtmarel.com/sec-filings/all-sec-filings/content/0001628280-26-069624/jbt-20260930.htm): 관세 비용 존재, 보호무역 순증 이익 미입증.
+
+후속: JBTM/ROK/CGNX의 고객 자동화 ROI, PWR/EME 비교, KLAC/AMAT/TER의 국내 장비 대체 범위, LEU/CCJ/MP의 정책 의존·CAPEX/희석 검증. 현 주가·정상화 FCF·세후 비교 미완료. NO_BUY_APPROVAL.
