@@ -145,3 +145,31 @@ Owner의 계속 발굴 요청. 신규 비교 후보만, 기존 핵심/제외/보
 - [CVCO FY27 Q2](https://www.sec.gov/Archives/edgar/data/278166/000162828026068294/cvco-20260926xex991.htm): 주택 판매량·단가 증가 및 인수 영향. [SKY FY27 Q2](https://www.sec.gov/Archives/edgar/data/90896/000119312526445376/sky-ex99_1.htm). [Census MHS](https://www.census.gov/programs-surveys/mhs/data/annual-data.html) 공장제작 주택 가격/면적 비교; 토지 및 설치·주거 전체 비용을 별도 산정해야 함.
 - [TCMD Q3](https://tactilemedical.gcs-web.com/news-releases/news-release-details/tactile-systems-technology-inc-reports-third-quarter-2026): 9M 매출 $252.8M +12%, 순익 $13.2M vs $8.5M, Q3 림프부종 제품 매출 89%, Q3 순익 전년 대비 감소. [INGN Q3](https://investor.inogen.com/news-events/press-releases/detail/270/inogen-announces-third-quarter-2026-financial-results): 미국 산소 렌탈 사업 11/2 매각, 계속사업 GAAP 순손실 $14.8M. 렌탈 매각으로 보험 의존 해소 단정 금지.
 - PM 신규 우선 심화 MFP vs JBTM, SYM vs 현대무벡스/SFA, CVCO vs SKY, TCMD는 보험 및 직접 지불 분리 후 판단. 한국 경쟁력 동급이면 세후 우위 적용. 현재 주가/ROIC/FCF/오너 리스크 전수 감사 및 실제 순수혜 미완료. NO_BUY_APPROVAL.
+
+## 후속 — 개인 소형 제조·하드웨어 신뢰·영양·반려동물 건강 (2026-11-30)
+
+신규 비교 후보 10개. 기존 활성/제외/보류와 JBTM R1 유지. HD 20–34 개인 능력 강화, 55/59 관계·자원 변화의 경제 응용 가설이며 원문 산업 예측 아님. 반려동물이 인간관계를 대체한다는 확정 주장 금지. 개인 직접군과 기업/기관 인프라 간접군 구분.
+
+| 기업 | 티커 | 수혜 가설 | 반증 및 비교 |
+|---|---|---|---|
+| Cricut | CRCT | 소형 디지털 커팅기·소재·디자인 플랫폼으로 개인 제작/소규모 판매 | AI 구독 대체, 저가 하드웨어, 취미 수요, 관세 환급 정상화 |
+| NXP | NXPI | 물리적 보안 칩·기기 인증·암호키 보호, AI 에이전트/IoT 증가 | 자동차 등 타 사업 비중, 보안 단독 매출/이익 미확인, 삼성 시스템 LSI/Infineon 등 경쟁. 네덜란드 본사 Nasdaq 미국 상장 |
+| IDEXX | IDXX | 반려동물 질환 조기 발견·정밀진단, 장비와 반복 검사 | 수의사/병원 중심 간접 수혜, 반려동물 보유/병원 방문·가계 부담, 높은 가격 |
+| Iron Mountain | IRM | 물리 기록/디지털 보관, IT 장비 데이터 삭제·재활용, 데이터센터 | REIT 자본비용·부채, 종이 기록 감소, 기업 고객 위주, 개인 자산 직접 보관과 다름 |
+| Simply Good Foods | SMPL | 고단백·저당 간편식 Quest/Atkins/OWYN | 실제 개인맞춤 영양 아님, 브랜드/원료 경쟁, 판매 둔화 |
+| e.l.f. Beauty | ELF | 저렴한 미용·개인 자기관리 | APR와 일부 비교, 브랜드/유행·관세·M&A; 기존 제외 종목 복원 아님 |
+| ESAB | ESAB | 용접기·소모품·협동로봇으로 숙련공 생산성 | LECO 신규 경쟁 비교, 인수 성장과 유기성장 구별 |
+| 노바렉스 | 194700 | 건강기능식품 OEM/ODM, 기능성 원료·제형 | 소비자 브랜드 소유와 다름, 중국 등 수출 지역 집중/수익·원료/고객 의존 및 오너 리스크 |
+| 매일유업 | 267980 | 셀렉스 등 성인 단백질/노년 영양 | 국내 인구감소·유제품 사업 희석, 수출·마진 검증 |
+| Yubico | YUBICO | 물리 보안키/인증·서명, AI 피싱 대응 | 스웨덴 Nasdaq Stockholm 상장, 미국 상장 아님; 비교군만, 플랫폼 내장 패스키 경쟁 |
+
+추가 비교 Glanbia(아일랜드 Euronext Dublin 주상장 및 LSE 보조상장, 기본 미국/한국 투자군 제외): Optimum Nutrition/Isopure 및 영양 원료. 기존 BRBR 제외 유지. 구조적 수혜형 후보(실제 해자/순수혜 미확정), 소프트웨어 기능 및 중개 대체 부분은 과도기형 가능성 별도 검증.
+
+### 공개 근거 (2026-11-30 조회)
+- [CRCT Q3 SEC](https://www.sec.gov/Archives/edgar/data/1828962/000182896226000057/cricutq32026earningsrelease.htm), [회사 IR](https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/): 매출 $188.622M vs $170.437M(+10.7%), EBIT $33.888M(18.0%), 활성 사용자 약5.99M, 구독자 3.07M+, 최근 90일 이용자와 등록 사용자 구분. [Q3 10-Q 재게시](https://financialfilings.com/filings/cricut-inc/interim-quarterly-report/2026/75577160/) 2Q 관세 환급 승인 $20.3M(이자 포함), Q3 정상화 이익 별도 감사.
+- [NXP EdgeLock](https://www.nxp.com/products/security-and-authentication/authentication%3AMC_71548), [Q3](https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-third-quarter-2026-results/): IC 수준 신뢰 기반; AI 보안 직접 매출 미확인. [Yubico 11/19 CMD](https://investors.yubico.com/en/yubico-capital-markets-day-2026-securing-digital-identities-in-the-age-of-ai/) 5년 연평균 매출 +15–20%, 2031 EBIT 마진 20% 접근 목표(회사 목표), [상장](https://investors.yubico.com/sv/investerare/aktien/).
+- [IDXX Q3](https://ir.idexx.com/news-events/press-releases/detail/420/idexx-laboratories-announces-third-quarter-results) 매출 $1.214B, +10% 보고/유기. [Reuters 11/2](https://www.reuters.com/business/healthcare-pharmaceuticals/idexx-raises-forecast-betting-diagnostics-can-offset-weak-vet-visits-2026-11-02/) 미국 기존 병원 임상 방문 추정 -1.8%, 검사 빈도/신제품 효과.
+- [IRM Q3](https://investors.ironmountain.com/news/news-details/2026/Iron-Mountain-Reports-Third-Quarter-2026-Results/default.aspx) 데이터센터·디지털·ALM 합산 성장 >30%, 전사 성장 아님. [SMPL FY26](https://www.sec.gov/Archives/edgar/data/1702744/000170274426000028/a991_pressreleasexq4x2026.htm) Q4 소매 실판매 -8%, Quest -2%/Atkins -23%/OWYN -7%. [Glanbia 11/4](https://www.glanbia.com/news/q3-ims-2026) ON 9M LFL +25.8%, [H1](https://www.glanbia.com/media/press-releases/2026-half-year-results) PN EBITDA 마진 12.6%, 유청 원가 상승.
+- [ELF FY27 Q2](https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/11-04-2026-210608777), [ESAB Q3](https://investors.esabcorporation.com/news/news-details/2026/ESAB-Corporation-Announces-Third-Quarter-2026-Results/default.aspx) 매출 +13.3% 보고 vs 유기 +2.3%.
+- [노바렉스 공식 사업](https://www.novarex.co.kr/), [분기 공시 재게시](https://www.awakeplus.co.kr/data/view/20261113001125) Q3 매출 925억, EBIT 66억, 순손실 19억(2차 공시 요약, 원문·손실 원인 검증 필요). [매일홀딩스 KRX 합병공시](https://kind.krx.co.kr/external/2026/04/14/000308/20260414000770/11344.htm), [반기보고서 재게시](https://samara.kr/disclosure/20260814003196) 매일헬스뉴트리션 2026-05-01 매일유업 흡수합병, 신규 주식 발행 없는 완전자회사 합병.
+- PM 우선 연구 CRCT(실제 제조/플랫폼 해자), NXPI(보안 사업 비중), IDXX(반려동물 진단 반복매출), 노바렉스(수출·수익/거버넌스), ESAB vs LECO. 가격+25% 스트레스, 동일시점 가격·주당 FCF·한국 대체 비교 미완료. NO_BUY_APPROVAL.
