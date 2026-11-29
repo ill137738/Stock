@@ -62,3 +62,32 @@ Owner 질문: AI가 소프트웨어 회사를 대체할 가능성, Cloudflare의
 - [TT Q3](https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Reports-Strong-Third-Quarter-Results-Raises-Full-Year-Revenue-Guidance-Reaffirms-Full-Year-EPS-Guidance/default.aspx): 수주잔고 $12.5B(+73%), 미주 상업 HVAC 약+80%, 수주잔고는 매출 아님. [LG Q3](https://lgcorp.com/media/release/30726), [삼성 FläktGroup 생산라인 계획](https://www.flaktgroup.com/en/news/news-archive/2026/september/flaktgroup-to-establish-hvac-production-line-in-korea/).
 - [WM FY25](https://www.sec.gov/Archives/edgar/data/823768/000110465926012049/wm-20251231x10k.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/823768/000162828026067830/wm-20260930.htm): Q3 매출 +6.3%, 연료/노동/위험관리 비용 증가도 존재. [GNRC Q3](https://generac.gcs-web.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results): 주택용 발전기 판매 증가, ESS 출하 감소.
 - 다음: ULS/AIT 우선 해자·동일 시점 밸류 검증, TT vs LG/삼성 및 ORLY vs 모비스 세후·제품군 비교. ECL 기존 물 테마 교차. 25% 가격 스트레스는 실제 고객 총비용/대체 가능성으로 검증. 환경변화 수혜 및 AI 대체 저항은 가설, 수익률 보장 없음.
+
+## 후속 — 물리적 실행·정밀 계측·농업 및 통신 자립 (2026-11-30)
+
+Owner: 신규 기업 계속 발굴. 비교 후보만 추가, 기존 우선순위/제외/보류 및 매매 승인 상태 불변. 구조적 수혜형 가설, HD 직접 예측 아님. 기업/국가 자립은 엄격 개인 직접군과 구별. 국내 대체 여부는 초기 스크리닝이며 현재 주가와 25% 가격 스트레스 실증 미완료.
+
+| 티커 | 사업과 수혜 가설 | 반증/한국 비교 |
+|---|---|---|
+| LECO | 용접/절단 자동화, 소모품, 현장 수리. 숙련공 부족·조선/전력/제조 현지화 | 조선선재 120030 용접재료 일부 중복, 시스템 자동화/서비스 비교; 경기/부품원가 |
+| MTD | 실험실·산업 정밀 계량/분석 및 품질 검사 | 한국 제품군별 대체 조사 필요; 연구/제조 CAPEX 및 중국 수요 |
+| TRMB | 정밀 위치 보정·건설 디지털화, 농업/측량 생산성 | 소프트웨어 비중 높아 AI 대체 및 경쟁 검증. 농업 사업 일부 JV 구조/실제 귀속 확인 |
+| DE | 정밀 농업·자율 작업 및 기계/부품 | 대동 000490, TYM 002900 소형 트랙터·자율주행 비교, 대형 장비/딜러망 차이. 농가 소득과 금리 |
+| WAT | 분석기기·소모품·서비스로 바이오 제조 품질 유지 | 인수 후 사업구조/희석/부채, 약품 R&D와 규제 수요; 국내 대체 조사 |
+| GGG | 정밀 유체·분체 이동/도포/분사 장비, 고객 재료 손실 절감 | 제조 CAPEX 및 경쟁; 한국 공급업체 제품별 비교 |
+| TDY | 산업영상·센서·해양/정밀 계측 | 방산 노출 별도, 고영 098460/뷰웍스 100120 제품군 일부 비교 |
+| IOT | 센서·카메라·차량/현장 데이터 기반 운영 효율 | SaaS 수익모델·OEM 자체 플랫폼·AI 대체·SBC, 데이터 접근권/개인정보 |
+| VMI | 정밀 관개·농업용수 효율 및 전력 인프라 | 농업 경기/수자원 제약, 전력 사업 중복, 물 절약량 검증 |
+| IRDM | 지상망 밖 L-band 위성 IoT·음성·데이터 | Starlink/직접 단말 통신 경쟁, 정부 계약/위성 갱신 CAPEX; 한국 위성 장비와 네트워크 운영은 다름 |
+
+한국 신규 비교: 고영(098460) 3D PCB/첨단 패키징 검사와 공정 최적화, 대동(000490)/TYM(002900) 농기계, 조선선재(120030) 용접재료. 한국 세후 우위는 동급 경쟁력/사업 노출일 때 적용. 국내 기업이 없다고 단정하지 않음. MSA Safety(MSA) 산업 가스·화염 검지 추가 관찰.
+
+### 근거 (2026-11-30 조회)
+- [LECO 3Q26 10-Q](https://www.sec.gov/Archives/edgar/data/59527/000005952726000027/leco-20260930x10q.htm) GAAP OPM17.3% vs16.6%; [회사 IR](https://ir.lincolnelectric.com/overview/) XpertLINC 피지컬 AI 플랫폼 발표, 실제 수익 기여 미확인.
+- [MTD FY25 10-K](https://www.sec.gov/Archives/edgar/data/1037646/000103764626000011/mtd-20251231.htm) 실험실 기기/서비스 56% 매출. [WAT FY25](https://www.sec.gov/Archives/edgar/data/1000697/000119312526062604/d778470d10k.htm) 소모품+서비스 반복매출 +8%, 과거 구조이며 이후 인수 반영 별도.
+- [TRMB Q3](https://www.sec.gov/Archives/edgar/data/864749/000086474926000119/a2026q3-8kex991.htm) ARR $2.56B +11%, 유기 +10%; [10-Q](https://www.sec.gov/Archives/edgar/data/864749/000086474926000121/trmb-20261002.htm) SW/서비스/반복매출 합계 Q3 76% (순수 SaaS 비중 아님).
+- [DE FY26](https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings), [Reuters 11/25](https://www.reuters.com/business/deere-forecasts-fiscal-2027-net-income-below-estimates-2026-11-25/) 농기계 회복 둔화/2027 이익 가이던스 기대 이하. [대동/TYM 11/6](https://www.hankyung.com/article/202611060493i) 자율주행 경쟁, SECONDARY.
+- [GGG FY25](https://www.sec.gov/Archives/edgar/data/42888/000004288826000081/ggg-20251226.htm), [TDY FY25](https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm), [고영 제품](https://kohyoung.com/kr/offerings/).
+- [IOT 2026-09-03](https://www.samsara.com/company/news/press-releases/q2-fiscal-year-27-results) ARR $2.1B 초과, +30% YoY, 회사 발표.
+- [VMI FY25](https://www.sec.gov/Archives/edgar/data/102729/000010272926000007/vmi-20251227x10k.htm) 북미 농업 매출 -11.3%; [IRDM 2026Q2](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000045/irdm-20260630.htm) 66개 운영 위성, 지상 인프라 포함. [MSA Q3](https://www.sec.gov/Archives/edgar/data/66570/000006657026000033/msa-20260930.htm).
+- PM 우선 심층 후보 LECO/MTD/고영/DE(대동·TYM 비교)/TRMB·IOT(데이터 해자 검증), 나머지 보조 관찰. 가격·FCF·ROIC·경쟁사 정량 비교 전 매수 판단 없음. NO_BUY_APPROVAL.
