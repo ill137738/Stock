@@ -1,0 +1,98 @@
+# 보호무역·공급망 분절 투자 테마 — 후보 원장 (2026-11-29 KST)
+
+**Status:** RESEARCH_ONLY / NO_BUY_APPROVAL / INITIAL_SCREEN. 독립 테마 정본. 기존 단백질 Core2·JBTM R1, 엄격 Sleeping Phoenix 직접군, 기존 제외/보류 결정은 변경하지 않는다. 기존 [통합 보고서](INVESTMENT_RESEARCH_CONSOLIDATED_20261119.md#1-투자전략-경제안보--생산성-혁신), [전력기기 원본](KOREA_POWER_EQUIPMENT_US_AI_DATACENTER_SUPPLY_CHAIN_20261117.md)과 연결. 개인 포지션·계좌 정보 없음.
+
+## 1. 결론 및 Owner 요구
+
+- Owner: 보호무역을 독립 테마로 문서화하고 한·미 후보를 리스트업, 한국 추가 수혜주 탐색. 사업 경쟁력과 위험조정 기대수익이 비슷하면 국내 주식의 세후 장점을 반영해 한국 우선 비교. 중국 직접 상장주 제외 원칙 유지.
+- PM 가설: 정책으로 단순 보호받는 기업보다 현지 생산의 높은 비용을 낮추거나, 중복 구축되는 설비와 필수 공급망에 제품을 파는 기업이 장기적으로 유리하다. 보호무역이 완화돼도 수요가 지속되면 **구조적 수혜형**, 정책·관세 초과이익에 주로 의존하면 **과도기형**. 각 기업의 본업 분류와 정책 수혜의 지속성을 분리한다.
+- 2026-11-25 USTR는 한국 포함 14개 경제권에 제조업 과잉생산 관련 Section 301 조치안을 발표. 한국은 기존 MFN 및 Section 301을 고려한 최대 15% 관세 검토(일부 예외), 2027-01-25 청문 예정. **확정 시행·기존 관세에 일률적으로 15% 추가라는 의미 아님**. 한국 국적과 우방국만으로 관세 면제 가정 금지. 10/28 Section 232 로봇/산업기계 조치 역시 협상·추가조치 가능성을 명시, 전 품목 일률 관세 확정으로 해석 금지. [P1–P3].
+- Sleeping Phoenix 교차 가설: 20–34 개인 인식·행동/생산 능력 강화에 AI·자동화가 기여할 수 있다. 공장·전력·소재는 **간접 인프라**, 경제안보·국방은 별도 테마(엄격 개인 직접군 자동 편입 금지). HD는 검증된 경제 예측이 아니다.
+- 우선 검증: 현지 생산 가동률과 원산지, 고객/제품별 수주·마진, 추가 설비 ROIC, 보조금 제외 FCF, 완전희석 주당 FCF, 지배구조 및 오너 프리미엄/리스크, 코리아 디스카운트 개선(미확정 법안은 조건부), 동시점 밸류에이션/세후 수익. 수출기업의 국내 인구 감소 직접수요 위험 낮게 보되 숙련인력·협력업체·현지 인건비는 검증.
+
+## 2. 기존 후보 전부 유지한 테마 목록
+
+우선순위는 PM 연구 순서, 매수 순위 아님. 미국 상장에는 해외 본사 기업 포함. 아래 제품/사업은 스크리닝 분류이며 현재 수주와 현지 제조율 전수검증은 미완료.
+
+| 기존 순위(세금 고려) | 기업 / 티커 | 핵심 수혜 | 유형(잠정) | 한국 대체/주의 |
+|---:|---|---|---|---|
+| 1 | HD현대일렉트릭 267260 | 미국 현지 변압기·그리드 | 구조적 수혜형 | 기존 전력 원본 참조; 증설 후 마진 정상화 |
+| 2 | 삼성전자 005930 | 메모리/파운드리·현지 팹·제조 자동화 | 구조적 수혜형 | 파운드리 수율·중국 팹·로봇 수익 미입증 |
+| 3 | LS ELECTRIC 010120 | 중저압 배전·스위치기어·PLC | 구조적 수혜형 | ETN/ROK 부분 중복, FI 회수·내부거래 |
+| 4 | Eaton ETN (아일랜드 본사, NYSE) | 배전·전력품질 | 구조적 수혜형 | LS 부분 대체, 북미 채널/제품 차이 |
+| 5 | Rockwell Automation ROK | PLC·제어·산업 SW | 구조적 수혜형 | LS 부분 대체; 전환비용·설치기반 검증 |
+| 6 | GE Vernova GEV | 가스터빈·발전·전력망 | 구조적 수혜형 | HD현대일렉트릭+두산에너빌리티 부분 대체 |
+| 7 | Quanta Services PWR | 미국 송배전 EPC/전기 시공 | 구조적 수혜형 | 현지 인력·면허·시공 네트워크 국내 직접 대체 낮음 |
+| 8 | Cognex CGNX | 머신비전·검사 | 구조적 수혜형 | 라온피플/뷰웍스 부분 비교; 동일 제품군 아님 |
+| 9 | Cameco CCJ (캐나다 본사, NYSE) | 우라늄·핵연료 | 구조적 수혜형 | 국내 광산 대체 없음; 원전 EPC와 다름 |
+| 10 | Freeport-McMoRan FCX | 구리 광산 | 구조적 수혜형 | 한국 구리 가공·제련과 경제성 다름 |
+| 11 | MP Materials MP | 희토류 광산·분리·자석 | 조건부 구조적 수혜형 | 고려아연/성일하이텍은 정제·재활용 비교, 직접 대체 아님 |
+| 비교 | TSMC TSM (대만 ADR) | 미국 파운드리 | 구조적 수혜형 | 삼성과 일부 겹치지만 순수 파운드리 해자 별도 |
+| 비교 | Applied Materials AMAT | 팹 설비 | 구조적 수혜형 | 원익IPS/주성 등 일부 품목만 중복 |
+| 비교 | Nucor NUE | 미국 철강/EAF | 본업 구조적, 관세 수혜 과도기형 | 보호 관세 의존·철강 경기 |
+| 비교 | 효성중공업 298040 | 멤피스 초고압 변압기 | 구조적 수혜형 | 기존 높은 오너 리스크/적격성 보류 유지 |
+| 비교 | 현대모비스 012330 | 북미 자동차 부품·A/S·로봇 부품 옵션 | 구조적 수혜형 후보 | 현대차·기아 의존, 로봇 이익 미입증 |
+| 비교 | SK하이닉스 000660 / SK스퀘어 402340 | 메모리·HBM/간접 지분 | 구조적 수혜형 | 미국 투자 단계/중국 생산·NAV 할인 별도 |
+| 비교 | 두산에너빌리티 034020 | 발전/원전 주기기 | 구조적 수혜형 후보 | 미국 실제 수주·이익 귀속/가스터빈 차이 |
+| 보류 | 한화오션 042660 | 미국 조선업·MRO 가능성 | 조건부 | 필리조선소 지분 이전 확인 필수 [P11] |
+
+## 3. 신규 한국 수혜 후보 및 비교군
+
+아래는 PM 신규 스크리닝(Owner 최종 편입 아님). 우선순위 A=먼저 심층검증, B=비교, C=고위험/정책 의존/HOLD. 등급은 투자수익 예측이 아니다.
+
+| 테마 | 한국 종목(코드) | 수혜 경로·현재 증거 수준 | 최대 반론 / 다음 검증 | 우선 |
+|---|---|---|---|---|
+| 전선/해저케이블 | LS㈜ 006260 | 비상장 LS전선 산하 LS GreenLink 버지니아 해저케이블 공장 착공, 2027 가동 목표 [P4] | LS전선/GreenLink 지분율·NAV·상장 자회사 중복, 해상풍력 취소·CAPEX. LS ELECTRIC에 이익 직접 귀속 아님 | A |
+| 전선/전력망 | 대한전선 001440, 가온전선 000500 | 전력케이블·현지 공급망 가설; 프로젝트/현지 제조 상태 UNKNOWN | 북미 현지 생산 vs 수출, 구리 전가·마진·수주 확인 | B |
+| 포설/자원 | LS마린솔루션 060370, LS에코에너지 229640 | 포설 및 해외 케이블/희토류 간접 후보 | GreenLink 매출/지분 자동 귀속 금지; 실제 계약·사업 비중 | B |
+| ESS 배터리 | LG에너지솔루션 373220 | 미국 랜싱 LFP ESS 셀 생산 2026-08-18 개시. 북미 연말 50GWh+ LFP 능력 회사 계획 [P5] | EV 라인 전환비용, 보조금 제외 EBIT/FCF, 중국 원료, 가격 경쟁·JV 경제적 지분 | A |
+| ESS 배터리 | 삼성SDI 006400 | 북미 배터리/ESS 공급망 비교 후보 | 실제 ESS 현지 생산·고객·가동 시기 및 보조금 제외 수익성 UNKNOWN | B |
+| ESS 시스템/전력 | LS ELECTRIC 010120 (기존), 삼성전자 005930 (간접) | 전력 제어 및 공장 자동화 교차 | 배터리 제조 이익과 구분, 매출 귀속 확인 | A |
+| 바이오 CDMO | 삼성바이오로직스 207940 | 2026-03-31 GSK 록빌 시설 인수 완료, 6만 L [P6] | 고객 이전·가동률·기술이전 기간, 중국 경쟁사 규제 실제 적용, 기업가치 | A |
+| 바이오시밀러/CMO | 셀트리온 068270 | 2025-12-31 미국 브랜치버그 인수 완료, 릴리 CMO 개시 발표 [P7] | 자체 제품 미국 생산 전환 및 FDA 승인, 약가·PBM·재고·회계/오너 리스크; CDMO와 사업 다름 | A |
+| 반도체 장비 | 한미반도체 042700 | 2026-10 미국 법인 설립, 기술지원 계획 [P8, SECONDARY] | 현지 서비스 ≠ 생산, 고객 편중·TC 본더 경쟁/하이브리드 본딩 | A |
+| 반도체 소부장 | 원익IPS 240810, HPSP 403870, 유진테크 084370, 주성엔지니어링 036930, 솔브레인 357780, 동진쎄미켐 005290, 이오테크닉스 039030, ISC 095340 | 팹 증설 및 소재/검사 수요 가설 | 미국 팹 고객사 인증·발주·현지 생산·수출통제 미검증; 종목명만으로 수혜 확정 금지 | B |
+| 자동화/로봇 | 레인보우로보틱스 277810, 두산로보틱스 454910, 로보티즈 108490, 에스피지 058610, 에스비비테크 389500 | 협동로봇·구동계·감속기 후보 | 양산 가격/수율/신뢰성·외부 고객·적자/밸류; 미국산 규정에 수출 불리할 수 있음 | B |
+| 머신비전 | 뷰웍스 100120, 라온피플 300120 | 산업용 영상/AI 검사 부분 비교 | 의료 영상·카메라·AI 시스템 사업 믹스 상이, CGNX 직접 대체 미입증 | B |
+| 전략광물 정제 | 고려아연 010130 | 테네시 Project Crucible CAPEX $6.6B, CHIPS 직접 지원 $210M, 2029 단계 가동 목표, 한국 생산 10종 우선 접근 약정 [P9] | 허가·조달/부채·소수지분 귀속·대규모 투자, 지배권 분쟁·주주 희석 집중 검증; 현재 미국 생산 수혜로 계산 금지 | A/HOLD |
+| 배터리 소재/재활용 | 포스코퓨처엠 003670, 에코프로비엠 247540, 성일하이텍 365340 | 비중국 소재·순환 공급망 가설 | 광물 원산지·장기 계약/현지 생산/금속 가격·자본비용, 중국 투입재 규정 | B |
+| 조선 | HD현대 267250, HD한국조선해양 009540, HD현대중공업 329180 | 2026-10-22 HD Hyundai USA와 Kiewit 미국 조선 JV 계획 [P10] | JV 출자·이익 귀속 상장사 확인, 미국 건조원가/법적 조달 요건·수주; 예정은 가동 아님 | B |
+| 조선/국방 | 한화오션 042660, 한화시스템 272210, 한화에어로스페이스 012450 | 필리조선소 그룹 내 재편 발표 [P11] | 기존 Hanwha Systems 60%/Ocean 40% → HDUSA 지배지분 인수 추진, 종결·경제적 귀속 재검증. 한화에어로 Owner 보류 유지 | C/HOLD |
+| 철강 | 현대제철 004020, POSCO홀딩스 005490 | 루이지애나 EAF 제철소 $5.8B 프로젝트 행사 2026-09-04 [P12]; POSCO 지분/수익 분리 확인 | 자동차 수요·공급과잉·CAPEX·원료, 보호 초과이익 일시적 | C |
+| 식품 현지생산 | CJ제일제당 097950, 농심 004370 | 미국 기존 생산 및 CJ 슈완스/수폴스 신규 투자 [P13, SECONDARY] | 단순 관세 방어 vs 추가 수혜, 미국 노동비·판매가·마진·신공장 수율. 삼양식품 003230 수출 중심 비교(현지 공장 최신 상태 UNKNOWN) | B |
+| 화장품 ODM | 코스맥스 192820, 한국콜마 161890, 코스메카코리아 241710 | 코스맥스 미국 뉴저지 FDA 시설 등록 확인 [P14]; 나머지 현지 생산/수주 재검증 | 시설 등록 ≠ 가동률/승인/수익성. 원료 수입·미국 원가, APR/파마리서치 브랜드 수출과 구분 | B |
+
+### 신규 미국 상장 보완 후보 (별도 비교; 1차 사실 추가 검증 필요)
+- VRT Vertiv, NVT nVent (아일랜드 본사), HUBB Hubbell, POWL Powell Industries: 전력/냉각/전기공급망. 기존 VRT/NVT 연구에 교차 태그.
+- FLNC Fluence: ESS 시스템(셀 제조와 다름), 공급망 현지화/수익성. TSLA 에너지와 피지컬 AI 옵션은 기존 트랙 참조.
+- BWXT BWX Technologies: 원자력 부품/연료·국방 노출, CCJ/두산에너빌리티 보완. CEG 발전 운영은 별도.
+- NUE, STLD Steel Dynamics: 미국 철강 현지생산; 관세 프리미엄은 과도기형. 실제 경쟁력과 업황 검증.
+- JBTM: 식품 현지 가공 자동화; 기존 Core2 우선순위 불변. PAHC는 별도 식량 공급망 보조 가설.
+- 비중국 지역으로 공급망이 이동할 때 운송 거리·중복 재고·보안비용이 증가할 수 있음. 철도/물류·사이버보안·산업용 수처리(예: ECL)도 탐색 가설이나 보호무역으로 교역량 감소/수요 둔화 가능 → 계약·노출 확인 전 신규 핵심 편입 금지.
+
+## 4. 우선 비교 및 세후 기준
+
+기존 보호무역 1~3위(HD현대일렉트릭/삼성전자/LS ELECTRIC)는 유지. 신규 A 우선 연구: (1) 삼성바이오로직스 vs 셀트리온, (2) LG에너지솔루션 vs 북미 ESS 경쟁군, (3) LS㈜ vs 전선 순수주 및 기존 LS ELECTRIC, (4) 한미반도체 vs 미국 장비/후공정 동종, (5) 고려아연은 정책 직접성 높으나 지배구조·투자금 검증 전 HOLD. 이는 테마 발굴 순서이며 전체 포트폴리오 순위 대체 아님.
+
+같은 제품·고객·지역의 이익/가치포착이 유사하면 한국 상장주 우선 비교. 차이가 크면 미국 상장주도 유지. 한국 거주 개인 일반계좌, 비대주주 장내 상장주식 양도차익 비과세(예외 있음), 통상 외국 상장주식 양도 순이익 합산 기본공제 연 250만원, 소득세 20%+지방소득세 2% 가정 [P15]. 배당/증권거래세/환전·환율/연간 손익통산·특례·미래 세법은 별도. 가상 1억원→2억원(마지막 해 일괄 매도, 다른 과세 차익 없음): 해외 세금 2,145만원, 세후 1억7,855만원. 국내 거래세 미반영. 실제 가격은 동시점 비교 전 UNKNOWN. 미국 수익률이 얼마나 높아야 세금 차이를 상쇄하는지 전체 기간의 주당 FCF/희석/배당을 적용해 모델링.
+
+## 5. 근거 및 반증 게이트
+
+아래 공식 원문은 확인일 2026-11-29. 정부 조치/회사 발표 확인을 실제 매출·마진·성과 독립 입증과 동일시하지 않는다.
+- P1 [USTR 2026-11-25 Section 301 조치안](https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural) — VERIFIED_PRIMARY, 제안/청문.
+- P2 [White House 2026-10-28 로봇/기계 조치](https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/) — VERIFIED_PRIMARY, 조치 범위/협상.
+- P3 [White House 2026-01 핵심광물 조치](https://www.whitehouse.gov/presidential-actions/2026/01/adjusting-imports-of-processed-critical-minerals-and-their-derivative-products-into-the-united-states/) — VERIFIED_PRIMARY.
+- P4 [LS GreenLink 착공](https://www.lsgreenlink.com/newsmedia/news/view?boardno=12), [연혁/2027 목표](https://www.lsgreenlink.com/about/ls_greenlink_history), [KRX LS 공시](https://kind.krx.co.kr/external/2026/03/12/002206/20260312005023/00591.htm) — COMPANY_CLAIM/공시.
+- P5 [LGES 2026-08-18 랜싱 생산 개시](https://www.lgensol.com/en/company/newsroom-detail?seq=8779), [Q3 공식](https://news.lgensol.com/company-news/press-releases/5549/) — COMPANY_CLAIM; 50GWh+ 북미(캐나다/JV 포함) 계획, 미국 단독 실적 아님.
+- P6 [삼성바이오로직스 록빌 인수 완료](https://samsungbiologics.com/media/company-news-view?boardseq=3596) — COMPANY_CLAIM.
+- P7 [셀트리온 시설 이전 및 CMO](https://www.celltrion.com/ko-kr/company/media-center/press-release/4380), [시설 생산능력](https://www.celltrion.com/en-us/business/production/facilities) — COMPANY_CLAIM.
+- P8 [연합뉴스 2026-10-19 한미USA](https://www.yna.co.kr/amp/view/AKR20261019034100003) — SECONDARY, 공시/회사 원문 추가.
+- P9 [NIST 지원 발표](https://www.nist.gov/news-events/news/2025/12/department-commerce-awards-chips-incentives-subsidiary-korea-zinc-crucible), [고려아연 투자계획](https://www.koreazinc.co.kr/en/korea-zinc-partners-with-the-u-s-department-of-war-and-u-s-department-of-commerce-to-build-a-state-of-the-art-critical-minerals-smelter-in-the-united-states-with-6-6-billion-of-capital-expenditures/), [연방 허가 현황](https://www.permits.performance.gov/fast-41-covered-projects-postings-agencies-project-crucible-1) — VERIFIED_PRIMARY/COMPANY_CLAIM, 계획.
+- P10 [Kiewit 2026-10-22 JV 발표](https://www.kiewit.com/newsroom/hd-hyundai-and-kiewit-announce-plans-for-next-generation-u-s-shipbuilding-joint-venture/) — COMPANY_CLAIM, 예정.
+- P11 [Hanwha Defense USA 2026-10 지배지분 인수 발표](https://hanwhadefenseusa.com/news-articles/hanwha-defense-usa-to-acquire-hanwha-philly-shipyard), [KRX 2026-11-12 공시](https://kind.krx.co.kr/external/2026/11/12/001006/20261112001934/11013.htm) — COMPANY_CLAIM/공시, 종결 미검증.
+- P12 [현대차그룹 2026-09-04 제철소 행사](https://www.hyundaimotorgroup.com/en/news/hyundai-steel-celebrates-louisiana-eaf-steel-mill-project-launch-driving-growth-for-us-manufacturing) — COMPANY_CLAIM, 계획.
+- P13 [연합뉴스 식품 현지생산](https://www.yna.co.kr/view/AKR20250403148800030), [조선비즈 2026-09-22](https://biz.chosun.com/distribution/food/2026/09/22/RDNFGR5YQJGT5FUQ6D7VBYP4BY/?outputType=amp) — SECONDARY, 최신 공장별 실적 미확인.
+- P14 [FDA 코스맥스 미국 시설 등록](https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?id=9306&set=Cosmetic-Product-Facility-Data) — VERIFIED_PRIMARY, 시설 등록만.
+- P15 [국세청 주식 양도 과세 기준](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8800), [2026 국세청 안내](https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1353905) — VERIFIED_PRIMARY; 실제 매도 전 재조회.
+
+**다음 작업:** 후보별 실제 미국 현지 제조 매출(법인 매출과 구분), 현지 공급 원산지·품목별 관세, 계약/수주잔고·증설 시점, 정상화 ROIC/FCF 및 주당 세후 기대수익을 같은 날짜로 비교. 정책 유지/완화/보복관세 3개 시나리오로 EPS 민감도. 한국 후보는 대주주 거래·희석·자회사 상장·M&A·오너 프리미엄을 별도 게이트로 유지. 기존 단백질 Core2/JBTM R1 우선과 활성·제외 종목 상태를 변경하지 않는다. 정책 확정·시장가격·법인별 이익 귀속·현지조달 인증과 미검증 소형주 모두 UNKNOWN. NO_BUY_APPROVAL.
