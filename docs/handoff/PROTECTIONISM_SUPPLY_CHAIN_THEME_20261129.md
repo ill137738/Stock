@@ -184,3 +184,15 @@ ETN은 LS ELECTRIC 부분 중복으로 이번 비대체 우선순위 밖(기존 
 - CCJ는 캐나다 국적/미국 상장으로 한국 세후 우위가 사라지는 것이 아님. 국내에 동일한 우라늄 광산/변환/글로벌 연료 서비스 노출이 없음. 한국 원전 EPC/기자재(두산 등)는 보완 관계. 미국 광산 UEC/UUUU 신규 비교(실제 생산·자산 및 희석 검증 전 후보만), LEU는 농축, CEG 발전. CCJ 구조적 수혜형 후보 유지; 공급망 해자 높음이라는 정성평가이며 주가 적정성·관세 순수혜/정확한 25% 전가 능력 미입증. 절대적 가격 결정권 없음.
 
 **후속:** §8의 전 후보를 0/10/25% 최종가격 상승 시 고객 총비용, 판매량, 수익·현금회전, 대체 가능성으로 감사. 원자재는 계약가격/시장가격/관세의 효과 분리. 기업별 현 시점 밸류·실제 계약 관세 분담 미완료. NO_BUY_APPROVAL.
+
+## 10. 에너지 교역 분절과 자립형 에너지원 (2026-11-29)
+
+Owner 질문: 보호무역으로 에너지 거래가 감소하면 원자력·석유·천연가스 중 무엇이 대체 에너지원이 될지 검토. PM 가설: 자원 수입국은 원자력/재생에너지/전기화/효율, 미국 등 자원국은 국내 가스와 원자력/재생에너지의 조합. 모든 에너지 교역 감소를 확정하지 않으며 우방국 재편과 총교역 축소 구분. 기존 후보·순위·승인 상태 유지.
+
+- [IEA WEO 2026 요약](https://www.iea.org/reports/world-energy-outlook-2026/executive-summary), [안보 및 비용](https://www.iea.org/reports/world-energy-outlook-2026/implications-for-energy-security-and-affordability), [추가 대응 시나리오](https://www.iea.org/reports/world-energy-outlook-2026/potential-additional-responses): 에너지 안보 강화 ARC에서 수입국 석유·가스 수입량 2035년까지 약 15% 감소, STEPS에서는 대체로 횡보. 재생/원자력/효율/전기화 수혜, 일부 신뢰 공급국 수출 확대 가능. 시나리오이지 확정 전망 아님.
+- [EIA 미국 2025 발전량](https://www.eia.gov/kids/energy-sources/electricity/electricity-in-the-us.php): 가스40.8%, 재생24.1%, 원자력17.7%, 석탄16.6%, 기타0.7%(반올림). [EIA 에너지 교역](https://www.eia.gov/todayinenergy/detail.php?id=67724): 미국 에너지/석유류 순수출, 원유는 순수입. 수출 차단 시 가스 국내가격 하락 가능, 해외가격 상승과 구분.
+- [WNA 원자력 안보](https://world-nuclear.org/Information-Library/Economic-Aspects/Nuclear-Power-and-Energy-Security): 1GW 가공 핵연료 약30t/년 vs 석탄 300만t 이상 예시. [NRC 연료주기](https://www.nrc.gov/reactors/power/atf/technologies/burnup): 24개월 주기 확대. 원전은 연료 비축 용이·수입가격 민감도 낮으나 원료/변환/농축/부품 수입, 건설 기간·금융·폐기물 위험.
+- [IEA 한국 에너지 정책](https://www.iea.org/reports/korea-2025/executive-summary), [11차 전기본](https://www.iea.org/policies/28827-11th-basic-electricity-supply-and-demand-plan?page=4): 2038 원전35.2%·재생29.2%·LNG10.6%·석탄10.1% 등 계획(미래 정책 변경 가능). 한국의 에너지 수입 위험, 석유의 수송/석화 용도와 전력용 분리.
+- [IEA ETP 2026](https://www.iea.org/reports/energy-technology-perspectives-2026/supply-chain-risks-and-industrial-competitiveness): 중국 태양광 공급망 생산능력 약85%, 리튬이온 배터리 약80%. 재생에너지 연료 독립과 설비/소재 의존은 별개; ESS는 발전원 아님. [IEA 2026 재생 전망](https://www.iea.org/reports/renewables-2026/energy-security-and-renewables).
+- 비교 후보(기존 목록 우선): CCJ/LEU/BWXT/CEG, 두산에너빌리티(034020) 원전; GEV 및 ETN/ROK/PWR, HD현대일렉트릭/LS ELECTRIC 전력 인프라; LNG(Cheniere)는 우방국 LNG 수입선 다변화 수혜 vs 총교역 위축 위험; 신규 비교 EQT(미국 가스 채굴), WMB(미국 가스 파이프라인), FSLR(미국 태양광 제조), 한화솔루션(009830, 미국 태양광 제조), LG에너지솔루션/삼성SDI ESS, TSLA 에너지 옵션, 지열 ORA(비교). 사업 노출/현재 가격/현지 원산지/지배구조/정상화 FCF 추가 검증. 석유는 XOM/CVX 비교만, 교역 제한과 수요 전기화 위험. 신규 매수/핵심 선정 아님.
+- 보호무역+고임금 자동화+AI 전력 수요의 교집합은 전력망/전력기기. 원자력/재생/가스 중 어느 쪽이 확대되더라도 연결·배전 필요(모든 프로젝트 수혜 또는 성장 보장 아님). 에너지 교역 분절의 구조적 수혜형 후보와 정책 보호 초과이익 과도기형을 계속 구분. NO_BUY_APPROVAL.
