@@ -37,3 +37,28 @@ Owner 질문: AI가 소프트웨어 회사를 대체할 가능성, Cloudflare의
 - [NET 2026-10-20 회사 발표](https://www.cloudflare.com/press/press-releases/2026/more-than-10-million-developers-are-building-on-cloudflare/): 개발자 1,000만+, 340+ 도시/130+ 국가, 13,888 연결망, 590Tbps 외부 네트워크 용량. 개발자 수는 유료고객 수 아님. CDN/WAF/DDoS/DNS/Zero Trust와 Workers/R2/D1/Durable Objects를 공유 네트워크에 결합. [Agent Cloud 2026-04-13](https://www.cloudflare.com/press/press-releases/2026/cloudflare-expands-its-agent-cloud-to-power-the-next-generation-of-agents/) Dynamic Workers/격리 코드 실행, Sandboxes, Think, Artifacts. AI 생성 코드가 많아지면 실행·저장·보안 수요가 늘 수 있음. [Pay Per Use](https://blog.cloudflare.com/pay-per-use/) 및 [agentic web](https://blog.cloudflare.com/agentic-web/) 콘텐츠 통제/사용료 결제 옵션, 수익 규모 미확인, AI가 직접 답하면서 웹 방문/광고 수입 감소 반론.
 - [2026Q3 공식](https://www.cloudflare.net/news/news-details/2026/Cloudflare-Announces-Third-Quarter-2026-Financial-Results/default.aspx): 매출 $782.5M(+39.2%), GAAP gross margin71.2%(전년74.0%), GAAP OPM -8.7%, non-GAAP OPM17.5%, FCF $82.08M(10.5%), SBC 및 관련 고용주 세금 $174.1M(22.2% 매출), 가중평균 기본주식수 357.126M vs 349.312M(+2.2%). FY26 매출 가이던스 $2.963–2.964B. [11/27 시총](https://stockanalysis.com/stocks/net/market-cap/) $106.37B → FY26 예상 PS 약35.9배. [종가](https://www.marketbeat.com/stocks/NYSE/NET/chart/) $296.79. 단순 10년 연 10% 시총 성장·미래 PER30배 필요 순이익 약 $9.2B(희석/배당/세금 제외), 순마진25% 가정 매출 $36.8B, FY26 대비 12.4배/연 28.7%. 목표주가가 아닌 허들.
 - 해자: 글로벌 네트워크 및 피어링, 보안 관측/대응, 서비스 결합, 개발자 생태계. 위험: AWS/Azure/GCP/Akamai/보안전문업체, 오픈소스/자체호스팅, 에이전트 플랫폼 번들, 무료 트래픽 비용, 장애·보안사고, SBC 희석·높은 PS. 보호무역/개인 생산력 교차 인프라 후보이나 중앙 플랫폼 의존도/데이터 이동권 검증. NET 구조적 수혜형 후보; 사업 경쟁력과 주가 분리, 고평가 검증 전 매수 판단 HOLD. SHOP/INTU/ADSK/ADBE 기능 대체/고객 데이터·결제·규제·전문기술 해자 재심사, DUOL 기존 비교 유지. 기존 활성/제외/우선순위 불변, NO_BUY_APPROVAL.
+
+## 후속 — 환경 변화 적응·물리적 검증·설비 수명 연장 (2026-11-30)
+
+상태: 신규 비교 스크리닝 / NO_BUY_APPROVAL. 기존 핵심/제외/보류 및 JBTM R1 불변. 사회·경제·기후 변화에 대한 독립 투자 가설, HD 원전의 직접 경제 예측 아님. 개인 자립 직접성과 산업 인프라 간접성을 구분. 신규 종목 우선순위는 가격 미반영 PM 가설.
+
+| 우선 | 기업 | 구조적 수혜 가설 | 한국 비교/주요 반론 |
+|---:|---|---|---|
+| 1 | UL Solutions ULS | AI/로봇·전기제품 증가, 물리적 시험·인증·신뢰 | 한국 KTL/KTC/KTR 등 시험기관 존재, 동일 규모 상장 대체 미확인. 인증 상호인정/규제 완화·경쟁·지배주주 영향 |
+| 2 | Applied Industrial Technologies AIT | 공장 고임금·자동화·가동중단 비용, 현지 부품/기술지원/정비 | LS ELECTRIC 자동화 일부 중복, 미국 MRO 네트워크 직접 대체 낮음; GWW 비교, CAPEX/유통 마진·경기 |
+| 3 | Ecolab ECL | 물·에너지·위생 비용 절감 | 기존 XYL/코웨이 비교, 산업 고객 중심; 화학 투입재·가격 전가 및 고객 절감 실측 |
+| 4 | Trane Technologies TT (아일랜드 본사, 미국 상장) | 폭염·효율·상업 공조·설치 후 서비스 | LG전자 066570/삼성전자 005930 부분 대체; 국내 우선 세후 비교, 수주 변환/고평가 |
+| 5 | O'Reilly ORLY | 차량 노후화·신차 부담·정비/DIY | 현대모비스 012330 A/S 비교, 다브랜드 소매·정비업체 공급망 차이; EV 정비 빈도·자율주행/운행거리·관세 |
+| 6 | Waste Management WM | 필수 지역 폐기물·매립 허가·재활용 자동화 | 한국 사업의 지역별 시장과 다름, 허가/환경부채·처리량·재활용 상품가격; 공공/기업 노출, 직접 자립군 아님 |
+| 7 | Generac GNRC | 가정/사업장 비상전원 및 전력품질 | TSLA ESS 및 한국 배터리 비교; 발전기는 연료 의존, 정전 빈도/재고·ESS 경쟁 |
+
+비교군: AZO(자동차 부품), RSG(폐기물), CARR(공조), GWW(산업 유통, 보호무역 기존). 신규 후보만이며 기업별 현재 실적/밸류·가격+25% 방어/정상화 FCF/오너 리스크 전수 검증 아님. HD/LOW, ALLE 등 기존 제외 복원 없음. 보험 중심 VRSK, 기관/공공 안전 AXON은 엄격 Phoenix 직접군 편입하지 않음.
+
+### 확인 근거 (2026-11-30)
+- [IEA Electricity 2026](https://www.iea.org/reports/electricity-2026/demand), [UNEP Adaptation Gap 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow): 냉방 수요와 기후 적응 필요. 투자 자금 부족/사업 수요 전환 불확실.
+- [ULS FY25 10-K](https://www.sec.gov/Archives/edgar/data/1901440/000190144026000005/uls-20251231.htm): 110개국 초과, 고객 8만 이상. [AI 제품 첫 인증](https://www.ul.com/news/ul-solutions-issues-first-certifications-under-ai-safety-testing-service-ai-enabled-products), [데이터센터 침지냉각 시험](https://www.ul.com/news/ul-solutions-launches-new-testing-help-performance-and-sustainability-data-centers-needed-ai), [Q3 2026](https://ir.ul.com/news/news-details/2026/UL-Solutions-Inc--Reports-Strong-Third-Quarter-2026-Results/default.aspx): 순이익률14.2%, 조정 EBITDA 마진28.6%. 모든 AI 제품 의무 인증 아님.
+- [AIT FY26 10-K](https://www.sec.gov/Archives/edgar/data/109563/000010956326000033/ait-20260630.htm): 약580개 시설, 940만개 이상 SKU 제공(보유 재고 전량 아님); 기술지원·현지 유지보수.
+- [ORLY Q3 10-Q](https://www.sec.gov/Archives/edgar/data/898173/000089817326000053/orly-20260930x10q.htm): 미국 자동차 평균 차령 2015년11.5→2025년12.8년(회사 인용), Q3 OPM21.4%, EPS +14%, 주식수 감소 영향. [Q3 동일점포 +7.2%](https://corporate.oreillyauto.com/2026/10/29/oreilly-automotive-inc-reports-third-quarter-2026-results-2/).
+- [TT Q3](https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Reports-Strong-Third-Quarter-Results-Raises-Full-Year-Revenue-Guidance-Reaffirms-Full-Year-EPS-Guidance/default.aspx): 수주잔고 $12.5B(+73%), 미주 상업 HVAC 약+80%, 수주잔고는 매출 아님. [LG Q3](https://lgcorp.com/media/release/30726), [삼성 FläktGroup 생산라인 계획](https://www.flaktgroup.com/en/news/news-archive/2026/september/flaktgroup-to-establish-hvac-production-line-in-korea/).
+- [WM FY25](https://www.sec.gov/Archives/edgar/data/823768/000110465926012049/wm-20251231x10k.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/823768/000162828026067830/wm-20260930.htm): Q3 매출 +6.3%, 연료/노동/위험관리 비용 증가도 존재. [GNRC Q3](https://generac.gcs-web.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results): 주택용 발전기 판매 증가, ESS 출하 감소.
+- 다음: ULS/AIT 우선 해자·동일 시점 밸류 검증, TT vs LG/삼성 및 ORLY vs 모비스 세후·제품군 비교. ECL 기존 물 테마 교차. 25% 가격 스트레스는 실제 고객 총비용/대체 가능성으로 검증. 환경변화 수혜 및 AI 대체 저항은 가설, 수익률 보장 없음.
