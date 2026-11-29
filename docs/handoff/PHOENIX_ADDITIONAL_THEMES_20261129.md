@@ -91,3 +91,32 @@ Owner: 신규 기업 계속 발굴. 비교 후보만 추가, 기존 우선순위
 - [IOT 2026-09-03](https://www.samsara.com/company/news/press-releases/q2-fiscal-year-27-results) ARR $2.1B 초과, +30% YoY, 회사 발표.
 - [VMI FY25](https://www.sec.gov/Archives/edgar/data/102729/000010272926000007/vmi-20251227x10k.htm) 북미 농업 매출 -11.3%; [IRDM 2026Q2](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000045/irdm-20260630.htm) 66개 운영 위성, 지상 인프라 포함. [MSA Q3](https://www.sec.gov/Archives/edgar/data/66570/000006657026000033/msa-20260930.htm).
 - PM 우선 심층 후보 LECO/MTD/고영/DE(대동·TYM 비교)/TRMB·IOT(데이터 해자 검증), 나머지 보조 관찰. 가격·FCF·ROIC·경쟁사 정량 비교 전 매수 판단 없음. NO_BUY_APPROVAL.
+
+## 후속 — 개인 전문작업·시각기능·주거 자립 (2026-11-30, 추가 발굴)
+
+신규 비교군이며 전체 핵심/제외/보류, JBTM R1, 매매승인 상태 불변. 주거관리 HD/LOW 제외 복원 금지. 개인 직접 효용과 기관 매출 구분; HD 원문 직접 예측 아님. 아래는 구조적 수혜형 후보, 실제 성장/25% 가격 스트레스·세후 수익 미검증.
+
+| 기업 | 티커 | 투자 가설 | 핵심 반론 |
+|---|---|---|---|
+| Snap-on | SNA | 개인 전문기술자·정비사의 작업 생산성, 정밀 공구/진단장비 | 프랜차이즈 재고·금융채권, EV·자율주행 정비 수요, 가격 프리미엄 |
+| Alcon (스위스, NYSE) | ALC | 시력 유지·교정, 렌즈 반복소비, 백내장 수술 | 수술 기관/보험 의존, 렌즈 경쟁 및 관세 환급 정상화 |
+| CooperCompanies | COO | 콘택트렌즈 및 생식의료 장비 | 유통 재고·보험/의료진, 렌즈 가격경쟁; 생식의료 수요는 HD 돌연변이 예언과 분리 |
+| Align Technology | ALGN | 디지털 치아교정·스캔/설계·맞춤 제조 | 치과 의존, 선택적 미용 수요·저가 경쟁, AI 설계 대체 |
+| Enphase Energy | ENPH | 가정 태양광 마이크로인버터·ESS·비상전원 제어 | 보조금·금리·설치비·관세 및 중국 경쟁, 데이터센터 사업은 검증 전 옵션 |
+| Resideo | REZI | 화재·누수 감지 및 차단, 온도/에너지 제어 | 전문 설치자/주택 경기, 일반 센서 상품화; ADI 분리 후 기준 재산정 |
+| Pentair (아일랜드, NYSE) | PNR | 물 처리·펌프·수영장 설비 | 수영장 선택소비, 코웨이/산업 수처리 일부 중복 |
+| A. O. Smith | AOS | 온수·정수·고효율 보일러 | 경동나비엔 009450 비교, 북미 주거 온수기 수요 약화, 중국 사업 지분 매각/라이선스 |
+| Owens Corning | OC | 단열로 냉난방 비용 절감 | 주택 신축/개보수 경기, 범용 소재 경쟁, 한국 단열재 비교 |
+| Abbott | ABT | CGM·진단·의료기기로 자기관리 | 기존 DXCM 비교, 전사 사업 다변화 및 의료기관 의존 |
+| QuidelOrtho | QDEL | 신속 현장 검사로 진단 시간 단축 | 기관 검사 비중 높음, 호흡기 검사 계절성, 재무·구조조정 위험 |
+| Stratasys (이스라엘, Nasdaq) | SSYS | 3D 프린터/재료로 현지 소량 맞춤 생산 | 주로 기업용, 저가 경쟁, GAAP 수익성·가동률, 기존 PRLB/XMTR과 비교 |
+
+한국 비교: 경동나비엔(009450) 북미 온수기/보일러(AOS와 비교, 현재 점유율·실적 별도 확인), 인터로조(119610) 렌즈(ALC/COO 일부 대체 가능성) — 2026-11-10 최대주주 담보 계약 정정 공시 관련 [2차 공시 요약](https://dartbrief.com/disclosures/20261110900222), 담보권 전부 실행 시 경영권 변동 위험; 2025 거래정지 해제 이력도 별도 원문 감사. **지배구조 검증 전 HOLD**, 한국 세후 우위만으로 선호 금지. 국내 단열재/치과 의료기기 후보는 별도 발굴.
+
+### 출처 및 초기 반론 (2026-11-30 조회)
+- [SNA Q3 SEC](https://www.sec.gov/Archives/edgar/data/91440/000009144026000169/q32026pressreleaseforpress.htm): 이동 판매점 재고 축소로 Tools Group 압박, 기술자 수요 안정은 경영진 설명.
+- [ALC Q3](https://investor.alcon.com/news-and-events/press-releases/news-details/2026/Innovation-and-Product-Launch-Momentum-Drive-Alcons-Third-Quarter-2026-Growth/default.aspx): Vision Care $1.2B(+6%), 렌즈 $737M(+4%), 수술 $1.5B(+4%); 전사 OPM14%에 $58M 관세 환급 포함. [COO Q3](https://investor.coopercos.com/news-releases/news-release-details/coopercompanies-announces-third-quarter-2026-results): 미국 유통 재고 조정. [ALGN Q3](https://investor.aligntech.com/news-releases/news-release-details/align-technology-announces-third-quarter-2026-financial-results): Invisalign/iTero/exocad, 매출 $1.015B vs $0.996B.
+- [ENPH Q3](https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-third-quarter-2026): 매출 $293.3M, 인버터 142만개·ESS129.9MWh, Q4 예상매출 $225–255M/최종판매 전분기 대비 -10% 가정, GAAP GM 38–41%에 관세 영향 약2%p 포함. [REZI Q3](https://investor.resideo.com/news/news-details/2026/Resideo-Announces-Third-Quarter-2026-Financial-Results-and-Updates-2026-Outlook/default.aspx): 8/3 ADI 분할 완료, 가정 제어/감지 중심. [REZI 뉴스](https://investor.resideo.com/news/default.aspx): L7 누수 감지·자동 차단.
+- [PNR Q3](https://investors.pentair.com/news-releases/news-release-details/pentair-reports-third-quarter-2026-results): FY26 매출 약 -3% 예상. [AOS Q3](https://investor.aosmith.com/news-releases/news-release-details/o-smith-reports-third-quarter-2026-results): 북미 부문 매출 $761.6M(+3%), 부문 이익률23.6%, 주거 온수기 수량 감소. [OC Q3](https://investor.owenscorning.com/investors/stock-performance-and-earnings/press-releases/press-release-details/2026/Owens-Corning-Announces-Third-Quarter-2026-Results/default.aspx): 단열 부문 매출 $1.001B vs $0.941B, EBITDA $215M/21%.
+- [ABT Q3](https://abbott.mediaroom.com/2026-10-21-Abbott-Reports-Third-Quarter-2026-Results-and-Reaffirms-Full-Year-EPS-Guidance): 혈액 기반 대장암 선별검사 출시(재택 자가검사와 다름). [QDEL Q3](https://ir.quidelortho.com/news/news-release-details/2026/QuidelOrtho-Reports-Third-Quarter-2026-Financial-Results/default.aspx): Point of Care $119.6M(-27.3%), 호흡기 시즌 약세. [SSYS Q3](https://investors.stratasys.com/news-events/press-releases/detail/998/stratasys-releases-third-quarter-2026-financial-results): 산업용 적층제조, 현지화 수혜는 회사 견해.
+- PM 우선 심화: SNA, ALC/COO(인터로조 HOLD 비교), ENPH/REZI(개인 에너지·주거 위험관리), AOS vs 경동나비엔, SSYS vs PRLB. 현재 가격·ROIC/FCF·관세 전가·25% 가격탄력성 미완료. NO_BUY_APPROVAL.
