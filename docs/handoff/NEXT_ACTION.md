@@ -256,3 +256,7 @@ Ethereum L1/L2의 검증 가능한 기업결제·스테이블코인 정산 총�
 
 ## 2026-12-04 1차 환경변화 후보 소거
 기존 JBTM R1 유지. 새 비교 연구 ADSK의 AI 보완/대체·산업 전환비용, 삼양식품 브랜드 재구매/해외 매출·중국 공급망·정상화 주당 FCF, SK하이닉스/TSM/ASML의 AI CAPEX·밸류, TSLA 본업과 FSD/로봇 수익. 제외 9개 신규 연구 중단(기존 원장 보존). 보류 6개 PM 재심사 완료, Owner 최종 결정 대기; 자동 제외/복원 금지. [후보 원장](COMPANIES.md), [통합 보고서](INVESTMENT_RESEARCH_CONSOLIDATED_20261119.md). NO_BUY_APPROVAL.
+
+
+## 2026-12-04 보호무역·주택 과점·레인보우 삼성 결합 후속
+- Owner 레인보우로보틱스(277810) **HOLD 유지 확정**, 삼성 35% 지분 및 제조·유통 결합 검증. PM 기존 제외 권고 철회. CVCO/SKY도 PM 제외 권고 철회 및 과점·금리·총주거비 심층 HOLD. PRLB/XMTR/005380은 PM 제외 권고 유지, Owner 최종 제외 미승인. 기존 유지6/제외9 및 다른 종목·JBTM R1 불변. [통합 근거](INVESTMENT_RESEARCH_CONSOLIDATED_20261119.md). 보호무역+중고금리 지속/수요침체·금리인하 양방향 공통 스트레스. NO_BUY_APPROVAL.
