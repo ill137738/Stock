@@ -120,3 +120,26 @@ Core 2(JBTM·PAHC)와 JBTM 단일 최우선 심층 분석은 유지. ETH 매수�
 - **2026-11-25 OWNER_RESEARCH_ADD:** LLY 및 TSLA 활성 연구 편입, 기존 4개에 추가하여 6개. 전체 최종 포트폴리오·매수·비중 승인 아님. HIMS 제외 유지, ALLE 미결정, 명품 자동 복원 없음. NO_BUY_APPROVAL.
 
 - 2026-11-25 OWNER_EXCLUDED ALLE: 개인보다 기관/비주거 노출 비중이 높은 점으로 활성 제외, 기존 §23 보존, 재편입 Owner 승인 필요. Owner 분류 논의에 따라 PM 파마리서치 직접군/AI 인프라 간접군/식량 교차군으로 정리(기존 등급 보존); 신규 GRMN/DXCM/RMD/DUOL 비교만. 매수 승인 없음.
+
+
+## 2026-12-04 1차 환경변화 후보 소거 — Owner 승인 및 보류 재검토
+
+Owner가 이전 PM 유지 6개 및 제외 9개를 승인하고, 보류 6개 재검토와 GitHub 반영을 요청했다. 기존 연구 순서·Core2·기존 Phoenix 11개·기타 후보 및 매매 승인 상태는 변경하지 않는다. 유지 6개 중 TSLA는 이미 활성, TSM/ASML/SK하이닉스는 기존 비교군에서 유지 확정, ADSK/삼양식품은 신규 적극 연구 대상으로 등록. 최종 핵심 5개 포트폴리오 승격/비중 결정 아님.
+
+| 상태 | 티커 | 이유 |
+|---|---|---|
+| OWNER_RESEARCH_KEEP | ADSK | 산업 CAD/BIM·검증 및 전환비용, AI 보완 가설 |
+| OWNER_RESEARCH_KEEP | 000660 | SK하이닉스 메모리 직접 노출 |
+| OWNER_RESEARCH_KEEP | TSM | 첨단 파운드리 대체 난도 |
+| OWNER_RESEARCH_KEEP | ASML | 상업 EUV 독보성 |
+| OWNER_RESEARCH_KEEP | 003230 | 삼양식품 브랜드 프리미엄·글로벌 성장; 중국 생산 노출 및 불닭 집중 별도 검증 |
+| OWNER_RESEARCH_KEEP | TSLA | 자율주행·로봇 옵션, 실제 수익·밸류 미검증 |
+| OWNER_EXCLUDED | ADBE, DUOL | 범용 생성 AI·튜터에 따른 기존 해자 약화 위험 |
+| OWNER_EXCLUDED | Schneider Electric (SU Paris) | US/KR 전력·냉각·자동화 투자 노출로 부분 대체 |
+| OWNER_EXCLUDED | 402340 | SK스퀘어 대신 하이닉스 직접 투자, NAV 할인 전략 별도 |
+| OWNER_EXCLUDED | 012330 | 현대모비스 A/S 중심, 로봇 부품 경쟁력 미입증 |
+| OWNER_EXCLUDED | 004370, 097950 | 농심·CJ제일제당 대신 삼양식품 우선 |
+| OWNER_EXCLUDED | SSYS, CRCT | 3D 프린팅/개인 제조 경쟁·해자 위험 |
+| OWNER_HOLD / PM_EXCLUDE_RECOMMENDED | CVCO, SKY, PRLB, XMTR, 005380, 277810 | 이번 재검토에서 PM 제외 권고, Owner 추가 결정 전 상태는 HOLD |
+
+미국·한국 우선, 비미국/비한국 본사·상장 기업은 대체불가 글로벌 해자가 있을 때 예외 검토(TSM/ASML 유지). 제외는 활성 신규 연구 중단 및 기존 비교 이력 보존; 자동 복원 금지. 기존 자료의 과거 후보 표에 우선한다. NO_BUY_APPROVAL.
