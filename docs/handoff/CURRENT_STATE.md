@@ -391,3 +391,7 @@
 
 ## 2026-12-04 1차 환경변화 후보 소거
 [후보 원장 최신 승인](COMPANIES.md) 적용: 유지 6 ADSK/000660/TSM/ASML/003230/TSLA; 제외 9 ADBE/DUOL/SU(Paris)/402340/012330/004370/097950/SSYS/CRCT. 보류 CVCO/SKY/PRLB/XMTR/005380/277810은 PM 제외 권고이나 Owner 최종 결정 전 HOLD. [통합 보고서 최신 재심사](INVESTMENT_RESEARCH_CONSOLIDATED_20261119.md). 이전 핵심 11개 및 JBTM R1/Core2·다른 후보 상태 불변. NO_BUY_APPROVAL.
+
+
+## 2026-12-04 보호무역·주택 과점·레인보우 삼성 결합 후속
+- Owner 레인보우로보틱스(277810) **HOLD 유지 확정**, 삼성 35% 지분 및 제조·유통 결합 검증. PM 기존 제외 권고 철회. CVCO/SKY도 PM 제외 권고 철회 및 과점·금리·총주거비 심층 HOLD. PRLB/XMTR/005380은 PM 제외 권고 유지, Owner 최종 제외 미승인. 기존 유지6/제외9 및 다른 종목·JBTM R1 불변. [통합 근거](INVESTMENT_RESEARCH_CONSOLIDATED_20261119.md). 보호무역+중고금리 지속/수요침체·금리인하 양방향 공통 스트레스. NO_BUY_APPROVAL.
