@@ -387,3 +387,7 @@
 - 최신 2026-11-25: LLY/TSLA Owner 연구 추가, Phoenix 활성 6개 ANT/COST/WMT/ALLE/LLY/TSLA. ALLE 적합성 하향/Owner 미결정. 신규 두 기업 기업질·가격·직접성 심층검증 대기. 파마리서치 별도 미용 교차 유지. HIMS 제외 및 JBTM R1 유지.
 
 - 최신 Phoenix 분류: ALLE Owner 제외. 파마리서치 직접 자기관리군 편입(기존 A/85 유지), 직접 6개 ANT/COST/WMT/LLY/TSLA/214450. AI 인프라 간접 VRT/MRVL/HD현대일렉트릭 3개, 식량 생산 간접 교차 JBTM/PAHC 2개. 기존 별도 AMZN/SPCX 탐색 유지. 신규 비교 GRMN/DXCM/RMD/DUOL 미편입. 최종 포트폴리오 아님. NO_BUY_APPROVAL.
+
+
+## 2026-12-04 1차 환경변화 후보 소거
+[후보 원장 최신 승인](COMPANIES.md) 적용: 유지 6 ADSK/000660/TSM/ASML/003230/TSLA; 제외 9 ADBE/DUOL/SU(Paris)/402340/012330/004370/097950/SSYS/CRCT. 보류 CVCO/SKY/PRLB/XMTR/005380/277810은 PM 제외 권고이나 Owner 최종 결정 전 HOLD. [통합 보고서 최신 재심사](INVESTMENT_RESEARCH_CONSOLIDATED_20261119.md). 이전 핵심 11개 및 JBTM R1/Core2·다른 후보 상태 불변. NO_BUY_APPROVAL.
