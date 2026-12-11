@@ -189,3 +189,7 @@ Owner가 이전 PM 유지 6개 및 제외 9개를 승인하고, 보류 6개 재�
 
 ## 2026-12-04 보호무역·주택 과점·레인보우 삼성 결합 후속
 - Owner 레인보우로보틱스(277810) **HOLD 유지 확정**, 삼성 35% 지분 및 제조·유통 결합 검증. PM 기존 제외 권고 철회. CVCO/SKY도 PM 제외 권고 철회 및 과점·금리·총주거비 심층 HOLD. PRLB/XMTR/005380은 PM 제외 권고 유지, Owner 최종 제외 미승인. 기존 유지6/제외9 및 다른 종목·JBTM R1 불변. [통합 근거](INVESTMENT_RESEARCH_CONSOLIDATED_20261119.md). 보호무역+중고금리 지속/수요침체·금리인하 양방향 공통 스트레스. NO_BUY_APPROVAL.
+
+
+## 2026-12-11 Owner 확정 — PRLB/XMTR 제외
+Owner 명시 결정: PRLB(Protolabs), XMTR(Xometry) 모두 `OWNER_EXCLUDED / ARCHIVED_COMPARATOR`로 전환. 기존 HOLD 및 PM 제외 권고 상태를 대체한다. 보호무역에 따른 현지 주문형 제조/조달 수요 확대 가능성은 인정하나, 범용 제조 경쟁·중개 가치 포착·독보적 기술 및 지속 가격결정력 미입증으로 활성 연구 종료. 과거 근거 보존, Owner 승인 없는 자동 재편입 금지. CVCO/SKY/277810 심층 HOLD, 005380 PM 제외 권고/Owner 결정 대기, 기존 유지·제외 및 JBTM R1 불변. NO_BUY_APPROVAL.
